@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "2e03c8cd464384cc63a9433ae2c0ad97fee895c2edfc3ae8992338c939025a75",
-  "notes": "Weather in the side panel; steadier home button"
+  "sha256": "61235698c2744fa0a3fe1bda4dcaf2a7a37d896ef25b4986b29e8531bcdd6956",
+  "notes": "No password at startup"
 }
