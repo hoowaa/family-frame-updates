@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "484e9a34736613f132dd2037f037871e912d27a78eedd7334db1c49b9e9c1c18",
-  "notes": "Wait for Android setup to finish before locking the tablet down (fixes QR setup)"
+  "sha256": "2ee0d746b5fe0f28a69a3b081c855880de447d589b0734f7d5cb21b529073420",
+  "notes": "USB setup can pass the connection settings"
 }
