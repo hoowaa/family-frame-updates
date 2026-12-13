@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
+  "versionCode": 13,
+  "versionName": "1.12",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "e53ee1ab245d2693dacc81a4009aa0c4da1b313b9581038c8565990090fe8368",
-  "notes": "Eufy returns to the frame after 20 seconds"
+  "sha256": "d6e78312948cbd89be072cbf6e988c5383c01bb55700685a4977893ea324a942",
+  "notes": "Weather location fix"
 }
