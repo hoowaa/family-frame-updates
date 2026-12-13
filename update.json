@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "21ad8d00ef1ba00bf37f143dfe1f1bfb45453cbfb0063b1af55b78767a57e590",
-  "notes": "Pick side-panel apps on the tablet; no bottom bar"
+  "sha256": "8457bf516b6877aee47afe12e8e4dca3b89ccc6f1c6caa5d46844eac3992b52e",
+  "notes": "Big-button admin screen"
 }
