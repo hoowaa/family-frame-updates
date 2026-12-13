@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "b0df6293a2ca2bce0c1730acc29c0d41ac838839aae5f9e2155b3a45a7564bfd",
-  "notes": "Swipe-down rules apply right away"
+  "sha256": "0ef8ba5868171dea42c860c27d969124982b77743b285df9d4cd962d35b16a10",
+  "notes": "Doorbell pop-up card"
 }
