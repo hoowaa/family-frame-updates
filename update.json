@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "e7e467740a2ba99dee716a1802853d3feed5da8f51231417bb3e63da8c7363f6",
-  "notes": "Side panel with clock and apps, floating home button, transitions, captions, favorites, dashboard commands"
+  "sha256": "84e2cb89bbdadf7d641d1ce3c2ea4596242941965bee5d2d70edbe43fcd78cd3",
+  "notes": "Screen stays on"
 }
