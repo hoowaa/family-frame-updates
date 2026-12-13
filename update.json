@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "61235698c2744fa0a3fe1bda4dcaf2a7a37d896ef25b4986b29e8531bcdd6956",
-  "notes": "No password at startup"
+  "sha256": "b0df6293a2ca2bce0c1730acc29c0d41ac838839aae5f9e2155b3a45a7564bfd",
+  "notes": "Swipe-down rules apply right away"
 }
