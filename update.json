@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
+  "versionCode": 20,
+  "versionName": "1.19",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "48f2f4c87442f05f57e575b58c0fe066327ad2965e5398da29f57b2167c81133",
-  "notes": "Ring opens Eufy; Eufy closes only when idle"
+  "sha256": "f9c5f806a00a1fe81e2a93a1605a37c284133e32bd9d49a2fa31d404bb73983d",
+  "notes": ""
 }
