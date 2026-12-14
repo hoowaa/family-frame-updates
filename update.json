@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
+  "versionCode": 18,
+  "versionName": "1.17",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "3f4bbd71aaa9e88b061163ba0d7f73c245320f2d9676f8c058a352b4172fe8a0",
-  "notes": "PIN: last one set wins"
+  "sha256": "f80f76ae1ae9fcf1bf81285c443da423e32ba7ef6ea4ab9593e11c0d0b18e3f4",
+  "notes": "Pause button at the bottom of the photos"
 }
