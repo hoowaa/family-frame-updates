@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
+  "versionCode": 15,
+  "versionName": "1.14",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "51f33e9d1da5994c2f6db02f3919977647e280b28dcb17e883478a56a06b5b7f",
-  "notes": "Setup mode opens the normal home screen"
+  "sha256": "6d69731c0ff212d615caa772aede1fc3a7ae08650866424174e173d0a040440f",
+  "notes": "All pictures, pause, screensaver"
 }
