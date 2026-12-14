@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 14,
+  "versionName": "1.13",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "d6e78312948cbd89be072cbf6e988c5383c01bb55700685a4977893ea324a942",
-  "notes": "Weather location fix"
+  "sha256": "51f33e9d1da5994c2f6db02f3919977647e280b28dcb17e883478a56a06b5b7f",
+  "notes": "Setup mode opens the normal home screen"
 }
