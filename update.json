@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
+  "versionCode": 16,
+  "versionName": "1.15",
   "url": "https://raw.githubusercontent.com/hoowaa/family-frame-updates/main/family-frame.apk",
-  "sha256": "6d69731c0ff212d615caa772aede1fc3a7ae08650866424174e173d0a040440f",
-  "notes": "All pictures, pause, screensaver"
+  "sha256": "2b99174c1b2a853e3bf8af4adc3f306f62511ce27bd3b23a9fd57ff29f25d6af",
+  "notes": "One-tap doorbell pop-up switch"
 }
